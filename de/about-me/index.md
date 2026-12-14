@@ -12,7 +12,7 @@
 <!-- ![Frank](/images/frank_circle.jpg) -->
 <p style="text-align:center;padding: 15px;"><img src="/images/frank_circle.png" alt="Frank Zalkow"/></p>
 
-Ich bin Frank Zalkow, Senior Applied Scientist in [Microsofts](https://www.microsoft.com) IC3 (Intelligent Conversation and Communications Cloud) AI Team, wo ich daran arbeite, Sprachverarbeitung für Kommunkations-Szenarien zu verbessern. 2021 habe ich an der [Friedrich-Alexander-Universität Erlangen–Nürnberg (FAU)](https://www.fau.de/) promoviert (Dr.-Ing.) mit Arbeiten zur semantischen Musikverarbeitung und inhaltsbasierten Musiksuche. Ich interessiere mich für Deep Learning für Musik und Sprache, mit Fokus auf angewandte Forschung und Umsetzung, und führe Ideen von frühen Prototypen zu innovativen Produkten.
+Ich bin Frank Zalkow, Senior Applied Scientist in [Microsofts](https://www.microsoft.com) IC3 (Intelligent Conversation and Communications Cloud) Labs Team (ehemals IC3 AI), wo ich daran arbeite, Sprachverarbeitung für Kommunkations-Szenarien zu verbessern. 2021 habe ich an der [Friedrich-Alexander-Universität Erlangen–Nürnberg (FAU)](https://www.fau.de/) promoviert (Dr.-Ing.) mit Arbeiten zur semantischen Musikverarbeitung und inhaltsbasierten Musiksuche. Ich interessiere mich für Deep Learning für Musik und Sprache, mit Fokus auf angewandte Forschung und Umsetzung, und führe Ideen von frühen Prototypen zu innovativen Produkten.
 
 ## Ausbildung
 

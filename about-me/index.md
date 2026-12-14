@@ -14,7 +14,7 @@
 
 
 
-I am Frank Zalkow, a Senior Applied Scientist at [Microsoft's](https://www.microsoft.com) IC3 (Intelligent Conversation and Communications Cloud) AI team, where I work on improving speech processing in communication scenarios. I received my Ph.D. (Dr.-Ing.) in 2021 from [Friedrich–Alexander University Erlangen–Nürnberg (FAU)](https://www.fau.de/) for work in semantic music processing and content-based music retrieval. I am interested in deep learning for music and speech, with a focus on applied research and deployment, taking ideas from early prototypes to innovative products.
+I am Frank Zalkow, a Senior Applied Scientist at [Microsoft's](https://www.microsoft.com) IC3 (Intelligent Conversation and Communications Cloud) Labs team (formerly IC3 AI), where I work on improving speech processing in communication scenarios. I received my Ph.D. (Dr.-Ing.) in 2021 from [Friedrich–Alexander University Erlangen–Nürnberg (FAU)](https://www.fau.de/) for work in semantic music processing and content-based music retrieval. I am interested in deep learning for music and speech, with a focus on applied research and deployment, taking ideas from early prototypes to innovative products.
 
 ## Education
 
